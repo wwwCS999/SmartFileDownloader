@@ -1,0 +1,14 @@
+C:\Users\86184\SmartFileDownloader\SmartFileDownloader\bin\Debug\net8.0-windows\SmartFileDownloader.exe
+C:\Users\86184\SmartFileDownloader\SmartFileDownloader\bin\Debug\net8.0-windows\SmartFileDownloader.deps.json
+C:\Users\86184\SmartFileDownloader\SmartFileDownloader\bin\Debug\net8.0-windows\SmartFileDownloader.runtimeconfig.json
+C:\Users\86184\SmartFileDownloader\SmartFileDownloader\bin\Debug\net8.0-windows\SmartFileDownloader.dll
+C:\Users\86184\SmartFileDownloader\SmartFileDownloader\bin\Debug\net8.0-windows\SmartFileDownloader.pdb
+C:\Users\86184\SmartFileDownloader\SmartFileDownloader\obj\Debug\net8.0-windows\SmartFileDownloader.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\86184\SmartFileDownloader\SmartFileDownloader\obj\Debug\net8.0-windows\SmartFileDownloader.AssemblyInfoInputs.cache
+C:\Users\86184\SmartFileDownloader\SmartFileDownloader\obj\Debug\net8.0-windows\SmartFileDownloader.AssemblyInfo.cs
+C:\Users\86184\SmartFileDownloader\SmartFileDownloader\obj\Debug\net8.0-windows\SmartFileDownloader.csproj.CoreCompileInputs.cache
+C:\Users\86184\SmartFileDownloader\SmartFileDownloader\obj\Debug\net8.0-windows\SmartFileDownloader.dll
+C:\Users\86184\SmartFileDownloader\SmartFileDownloader\obj\Debug\net8.0-windows\refint\SmartFileDownloader.dll
+C:\Users\86184\SmartFileDownloader\SmartFileDownloader\obj\Debug\net8.0-windows\SmartFileDownloader.pdb
+C:\Users\86184\SmartFileDownloader\SmartFileDownloader\obj\Debug\net8.0-windows\SmartFileDownloader.genruntimeconfig.cache
+C:\Users\86184\SmartFileDownloader\SmartFileDownloader\obj\Debug\net8.0-windows\ref\SmartFileDownloader.dll

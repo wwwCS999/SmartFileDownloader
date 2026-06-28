@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SmartFileDownloader.Tests/SmartFileDownloader.Tests.csproj" />
+  <Project Path="SmartFileDownloader/SmartFileDownloader.csproj" />
+</Solution>
